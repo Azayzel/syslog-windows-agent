@@ -1,6 +1,6 @@
 ﻿# Jakkl - Syslog Windows Agent ![Jakkl](https://github.com/Azayzel/syslog-windows-agent/blob/master/jakkl_sm.png "Jakkl")
 
-A Free Windows Event Collector Agent to send logs to a Syslog (ex: Syslog-ng) Server. The agent uses the standard [SYSLOG](https://tools.ietf.org/html/rfc5424) protocol for sending messages.
+A Free Windows Event Collector Agent to send logs to any Syslog server that accepts the standard protocol — e.g. syslog-ng. The agent uses the standard [SYSLOG](https://tools.ietf.org/html/rfc5424) protocol for sending messages, so the receiving side does not need anything Jakkl-specific.
 
 # Getting Started 
 
